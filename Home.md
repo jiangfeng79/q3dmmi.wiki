@@ -10,7 +10,7 @@ This is a simple C++ application which reads Shape file format vector 2D graphic
 ## How to build it
 You need:
 * Dev tools:
-Visual studio 2013+ with qt addin plugin
+Visual studio 2013+ with qt addin plugin; QT 5.x
 * Dev libs:
 [Shapelib](http://shapelib.maptools.org/)
 * Map data(OSM):
