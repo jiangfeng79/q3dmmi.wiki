@@ -3,6 +3,8 @@ Welcome to the q3dmmi wiki!
 ##  What is it?
 This is a simple C++ application which reads Shape file format vector 2D graphics data and renders in an Opengl context. 60FPS refresh rate of vector graphics is easily achieved with moderate PC hardware.
 
+[[https://github.com/jiangfeng79/q3dmmi/blob/master/hmiios2014/Screenshots/1.png|alt=screenshot1]]
+
 ## How to build it
 You need:
 * Dev tools:
