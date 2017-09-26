@@ -5,13 +5,12 @@ This is a simple C++ application which reads Shape file format vector 2D graphic
 
 ## How to build it
 You need:
-Dev tools:
-Visual studio 2013+ with qt addin 
-Dev libs:
+* Dev tools:
+Visual studio 2013+ with qt addin plugin
+* Dev libs:
 [Shapelib](http://shapelib.maptools.org/)
-Map data(OSM):
-[Mapzen](https://mapzen.com/data/metro-extracts/)
-For demonstration purpose, Singapore map is included.
+* Map data(OSM):
+[Mapzen](https://mapzen.com/data/metro-extracts/), For demonstration purpose, Singapore map is included.
 
 ## About shapelib
 Readers are advised to read shapelib documents before building q3dmmi.
