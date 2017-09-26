@@ -15,7 +15,7 @@ For demonstration purpose, Singapore map is included.
 
 ## About shapelib
 Readers are advised to read shapelib documents before building q3dmmi.
-The shapelib should be built by the same compiler; by default lib is read the parallel directory of which q3dmmi is located, you can find more information from visual studio project settings.
+The shapelib should be built by the same compiler; by default lib is read from the parallel directory of which q3dmmi is located, you can find more information from visual studio project settings.
 
 ## Other Gis libraries
 The shape file is the simplest data format I can find for demonstration purpose.
