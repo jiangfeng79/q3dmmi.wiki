@@ -13,7 +13,7 @@ Visual studio 2013+ with qt addin plugin
 [Mapzen](https://mapzen.com/data/metro-extracts/), For demonstration purpose, Singapore map is included.
 
 ## About shapelib
-Readers are advised to read shapelib documents before building q3dmmi.
+You are advised to read shapelib documents before building q3dmmi.
 The shapelib should be built by the same compiler; by default lib is read from the parallel directory of which q3dmmi is located, you can find more information from visual studio project settings.
 
 ## Other Gis libraries
