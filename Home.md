@@ -1,0 +1,22 @@
+Welcome to the q3dmmi wiki!
+
+##  What is it?
+This is a simple C++ application which reads Shape file format vector 2D graphics data and renders in an Opengl context. 60FPS refresh rate of vector graphics is easily achieved with moderate PC hardware.
+
+## How to build it
+You need:
+Dev tools:
+Visual studio 2013+ with qt addin 
+Dev libs:
+[Shapelib](http://shapelib.maptools.org/)
+Map data(OSM):
+[Mapzen](https://mapzen.com/data/metro-extracts/)
+For demonstration purpose, Singapore map is included.
+
+## About shapelib
+Readers are advised to read shapelib documents before building q3dmmi.
+The shapelib should be built by the same compiler; by default lib is read the parallel directory of which q3dmmi is located, you can find more information from visual studio project settings.
+
+## Other Gis libraries
+The shape file is the simplest data format I can find for demonstration purpose.
+For more interesting data format support, e.g. S57 seachart, you can find [GDAL](http://www.gdal.org/) as a good source of information to explore.
