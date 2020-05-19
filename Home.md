@@ -6,6 +6,7 @@ This is a simple C++ application which reads Shape file format vector 2D graphic
 [[https://github.com/jiangfeng79/q3dmmi/blob/master/hmiios2014/Screenshots/1.png|alt=screenshot1]]
 [[https://github.com/jiangfeng79/q3dmmi/blob/master/hmiios2014/Screenshots/2.png|alt=screenshot2]]
 [[https://github.com/jiangfeng79/q3dmmi/blob/master/hmiios2014/Screenshots/3.png|alt=screenshot3]]
+[[https://github.com/jiangfeng79/q3dmmi/blob/master/hmiios2014/Screenshots/4.png|alt=screenshot4]]
 
 ## How to build it
 You need:
