@@ -15,7 +15,7 @@ You need:
 Visual studio 2013+ with qt addin plugin; QT 5.x
 * Dev libs:
 [Shapelib](http://shapelib.maptools.org/)
-configure;make;make install
+./configure;make;make install
 * Map data(OSM):
 [Mapzen](https://mapzen.com/data/metro-extracts/), For demonstration purpose, Singapore map is included.
 
