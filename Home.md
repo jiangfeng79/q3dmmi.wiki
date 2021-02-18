@@ -10,7 +10,9 @@ This is a simple C++ application which reads Shape file format vector 2D graphic
 [[https://github.com/jiangfeng79/q3dmmi/blob/master/hmiios2014/Screenshots/5.png|alt=screenshot5]]
 
 ## How to build it
-You need:
+[AppVeyor](https://www.appveyor.com/) is supported
+
+Manual build:
 * Dev tools:
 Visual studio 2013+ with qt addin plugin; QT 5.x
 * Dev libs:
