@@ -8,6 +8,7 @@ This is a simple C++ application which reads Shape file format vector 2D graphic
 [[https://github.com/jiangfeng79/q3dmmi/blob/master/hmiios2014/Screenshots/3.png|alt=screenshot3]]
 [[https://github.com/jiangfeng79/q3dmmi/blob/master/hmiios2014/Screenshots/4.png|alt=screenshot4]]
 [[https://github.com/jiangfeng79/q3dmmi/blob/master/hmiios2014/Screenshots/5.png|alt=screenshot5]]
+[[https://github.com/jiangfeng79/q3dmmi/blob/master/hmiios2014/Screenshots/6.png|alt=screenshot6]]
 
 ## How to build it
 [AppVeyor](https://ci.appveyor.com/project/jiangfeng79/q3dmmi) is supported
